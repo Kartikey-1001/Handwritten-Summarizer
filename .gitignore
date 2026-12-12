@@ -9,7 +9,7 @@ __pycache__/
 *.pyc
 
 # Streamlit cache
-.streamlit/
+.streamlit/secrets.toml
 
 # OCR / RAG generated data
 data/
